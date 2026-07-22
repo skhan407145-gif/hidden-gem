@@ -1,0 +1,10 @@
+{
+  "name": "LocalVibe",
+  "description": "Hyper-Local Hidden Gem Explorer. Discover authentic, non-chain cafes, bookstores, viewpoints, and street food vetted by local guides, with custom AI itineraries.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
